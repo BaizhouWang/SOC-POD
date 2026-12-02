@@ -1,0 +1,52 @@
+
+System.CurrrentDirectory         ./
+DATA.PATH                       /home/weili/software/openmx/openmx3.9/DFT_DATA19/
+System.Name                     pea
+level.of.stdout                   1
+level.of.fileout                  1
+HS.fileout                        on
+
+
+Species.Number                     5
+<Definition.of.Atomic.Species
+  H     H6.0-s2p1         H_PBE19
+  C     C6.0-s2p2d1       C_PBE19
+  N     N6.0-s2p2d1       N_PBE19
+  I     I7.0-s3p2d2f1     I_PBE19
+  Pb    Pb8.0-s3p2d2f1    Pb_PBE19
+Definition.of.Atomic.Species>
+
+
+
+Atoms.UnitVectors.Unit             Ang
+<Atoms.UnitVectors
+     8.432429    0.000000    0.000000
+    -0.081466    8.410489    0.000000
+    -5.391088   -1.460825   31.396683
+Atoms.UnitVectors>
+
+scf.XcType                    GGA-PBE
+scf.ElectronicTemperature     300.0
+scf.energycutoff              220.0
+scf.maxIter                   100
+scf.EigenvalueSolver          band
+scf.Kgrid                     2  2  1
+scf.Mixing.Type               rmm-diisk
+scf.Init.Mixing.Weight        0.05
+scf.Min.Mixing.Weight         0.01
+scf.Max.Mixing.Weight         0.30
+scf.Mixing.History            25
+scf.Mixing.StartPulay         15
+scf.criterion                 1.0e-7
+
+MD.Type                       nomd
+MD.maxIter                    1
+MD.TimeStep                   1.0
+MD.Opt.criterion              0.0003
+
+scf.SpinPolarization        NC        # On|Off|NC
+scf.SpinOrbit.Coupling      On         # On|Off, default=off
+
+
+Atoms.Number                       188
+Atoms.SpeciesAndCoordinates.Unit   FRAC
