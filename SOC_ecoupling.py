@@ -212,7 +212,7 @@ def act_sp(fragment_atoms_1based, atom_ao_start, atom_ao_count):
 def main():
     ensure_dirs()
 
-    from TB2J_OpenMX.ffiparser_patched2 import OpenmxWrapper
+    from TB2J_OpenMX.ffiparser import OpenmxWrapper
 
     atom_ao_start, atom_ao_count, ndim_book = build_atom_to_ao_offsets(NATOMS, ELE_GROUPS)
     h1_act_sp = act_sp(FRAG_DONOR, atom_ao_start, atom_ao_count)

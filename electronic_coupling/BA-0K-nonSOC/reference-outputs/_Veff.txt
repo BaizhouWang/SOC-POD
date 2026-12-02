@@ -1,0 +1,4 @@
+# Effective couplings  
+# spin-free: Veff = |V|  
+HOCO_HOCO_Veff  3.6512596398509943e-04  
+LUCO_LUCO_Veff  8.6903118740339424e-05   

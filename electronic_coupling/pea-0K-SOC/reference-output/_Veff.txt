@@ -1,0 +1,4 @@
+# Effective couplings 
+# SOC: Veff = sqrt(0.5*Tr(V V^dagger)) 
+HOCO_HOCO_Veff   3.8111966427086234e-05     
+ LUCO_LUCO_Veff  1.0609355287469789e-07  
